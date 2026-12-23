@@ -36,3 +36,35 @@ Created an interactive Power BI dashboard to analyze sales, profit, categories, 
 **Priyanka Sah**
 
 B.Sc. CSIT Student | Aspiring Data Scientist
+
+## Data Visualizations
+
+### 1. Sales by Category
+![Sales by Category](visualization/sales_by_category.png)
+
+### 2. Profit by Category
+![Profit by Category](visualization/profit_by_category.png)
+
+### 3. Sales by Region
+![Sales by Region](visualization/sales_by_region.png)
+
+### 4. Profit by Region
+![Profit by Region](visualization/profit_by_region.png)
+
+### 5. Sales by Segment
+![Sales by Segment](visualization/sales_by_segment.png)
+
+### 6. Profit by Segment
+![Profit by Segment](visualization/profit_by_segment.png)
+
+### 7. Monthly Sales Trend
+![Monthly Sales Trend](visualization/monthly_sales_trend.png)
+
+### 8. Monthly Profit Trend
+![Monthly Profit Trend](visualization/monthly_profit_trend.png)
+
+### 9. Top 10 Products
+![Top 10 Products](visualization/top_10_products.png)
+
+### 10. Discount vs Profit
+![Discount vs Profit](visualization/discount_vs_profit.png)
